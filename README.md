@@ -104,15 +104,6 @@ jupyter notebook scripts/model_evaluation.ipynb
 
 > If the video doesn't render in your Markdown viewer, [download and watch it here](assets/demo.mp4).
 
-<!-- TODO: Add static screenshots after first deployment. Suggested captures:
-  1. Predict tab — High Churn preset filled in, result showing ~85%+ probability (red bar)
-  2. Predict tab — No Churn preset, result showing <15% probability (green bar)
-  3. Model Analytics tab — leaderboard table with green/gold highlights
-  4. Model Analytics tab — ROC curves side-by-side chart
-  5. Model Analytics tab — feature importance horizontal bar charts (all 3 models)
--->
-
-**Live App:** `<!-- TODO: Add Streamlit Community Cloud URL after deployment -->`
 
 ---
 
